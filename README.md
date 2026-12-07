@@ -1,8 +1,9 @@
 # Hi, I'm Mohamed Rashin 👋
 
-🌱 Beginner developer based in **Singapore**
-💻 Currently learning **Python**, **Web Development** and **Machine Learning**
-🏢 Working at **Zo Quest**
+🌱 Beginner developer based in **Singapore**  
+💻 Currently learning **Python**, **Web Development** and **Machine Learning**  
+🏢 Working at **Zo Quest**  
+🌐 My website: **[raz-in.github.io](https://raz-in.github.io)**
 
 ## 🛠️ What I'm learning
 - Python
@@ -10,13 +11,16 @@
 - Machine Learning basics
 
 ## 🚀 My projects
-- **mlproject**: a machine learning project (more details coming soon)
+- 🌐 **[Personal Website](https://github.com/RAZ-IN/RAZ-IN.github.io)**: my portfolio site built with HTML & CSS, hosted on GitHub Pages. [See it live →](https://raz-in.github.io)
+- 🤖 **mlproject**: a machine learning project (coming soon)
 
 ## 🎯 My goals
 - Build one new project every month
 - Share everything I learn here on GitHub
 
 ## 📫 Contact me
-- GitHub: [RAZ-IN](https://github.com/RAZ-IN)
+- 🌐 Website: [raz-in.github.io](https://raz-in.github.io)
+- 💼 LinkedIn: [mohamed-rashin](https://www.linkedin.com/in/mohamed-rashin-4590b3240/)
+- 🐙 GitHub: [RAZ-IN](https://github.com/RAZ-IN)
 
 ⭐ Thanks for visiting my profile!
