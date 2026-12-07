@@ -12,6 +12,7 @@
 
 ## 🚀 My projects
 - 🌐 **[Personal Website](https://github.com/RAZ-IN/RAZ-IN.github.io)**: my portfolio site built with HTML & CSS, hosted on GitHub Pages. [See it live →](https://raz-in.github.io)
+- 💰 **[Expense Tracker](https://github.com/RAZ-IN/expense-tracker)**: a Python command-line app that records spending and shows a summary by category, with a bar chart
 - 🤖 **mlproject**: a machine learning project (coming soon)
 
 ## 🎯 My goals
